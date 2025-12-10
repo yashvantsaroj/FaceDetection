@@ -1,0 +1,8 @@
+#python.exe -m pip install --upgrade pip
+
+#pip install -r requirements.txt
+
+
+opencv-python==4.12.0.88
+opencv-contrib-python==4.12.0.88
+numpy==2.2.6

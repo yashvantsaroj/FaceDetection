@@ -1,0 +1,41 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Virtual Environment ---
+venv/
+ENV/
+env/
+.venv/
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+
+# --- OS Files ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
+
+# --- Media Files (optional: uncomment if you don't want to upload videos/images) ---
+# Media/*.mp4
+# Media/*.png
+# Media/*.jpg
+# Media/*.jpeg
+
+# --- Build Files ---
+build/
+dist/
+*.spec
+
+# --- Jupyter (if any) ---
+.ipynb_checkpoints/
+
+# --- Backup Files ---
+*.bak
+*.swp
+*.tmp
